@@ -1,6 +1,8 @@
 #Django_by_example
 ##Chapter 1:
 •	 Designing models and generating model migrations
+***
+
 •	 Creating an administration site for your models
 •	 Working with QuerySet and managers
 •	 Building views, templates, and URLs
@@ -13,3 +15,4 @@
 •	 Creating forms from models
 •	 Integrating third-party applications
 •	 Building complex QuerySets
+***
