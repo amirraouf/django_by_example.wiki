@@ -15,8 +15,12 @@
 
 ##Chapter 2:
 •	 Sending e-mails with Django
+
 •	 Creating forms and handling them in views
+
 •	 Creating forms from models
+
 •	 Integrating third-party applications
+
 •	 Building complex QuerySets
 ***
